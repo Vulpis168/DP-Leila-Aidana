@@ -1,0 +1,10 @@
+,FN (missed attacks),TP (detected attacks),FP (false alarms),TN (benign)
+Flow Duration,705.0,6.313344e+07,1.023464e+06,58877.5
+Total Fwd Packets,2.0,5.0,3.0,2.0
+Total Backward Packets,1.0,5.0,0.0,2.0
+Total Length of Fwd Packets,0.0,291.0,0.0,74.0
+Total Length of Bwd Packets,6.0,11595.0,0.0,172.0
+Flow Bytes/s,17.561506,138.5809,0.0,3769.041
+Init_Win_bytes_forward,296.0,256.0,8192.0,60.0
+Init_Win_bytes_backward,0.0,235.0,0.0,0.0
+Init_Win_bytes_backward_missing,0.0,0.0,1.0,1.0

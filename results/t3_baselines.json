@@ -1,0 +1,31 @@
+{
+  "LogReg": {
+    "params": {
+      "C": 10.0,
+      "class_weight": "balanced"
+    },
+    "train_s": 28.273595799983013,
+    "infer_s_per_10k": 0.0007448999676853418,
+    "val_PR-AUC": 0.977667190174231
+  },
+  "HGB": {
+    "params": {
+      "learning_rate": 0.05,
+      "max_leaf_nodes": 127.0,
+      "max_iter": 200.0
+    },
+    "train_s": 19.58768150000833,
+    "infer_s_per_10k": 0.01598339999327436,
+    "val_PR-AUC": 0.9999457440116676
+  },
+  "train_rows": 1539412,
+  "tune_rows": 300000,
+  "hardware": {
+    "python": "3.12.10",
+    "machine": "AMD64",
+    "processor": "Intel64 Family 6 Model 183 Stepping 1, GenuineIntel",
+    "cpu_count": 24,
+    "torch": "2.16.0+cpu",
+    "torch_threads": 16
+  }
+}

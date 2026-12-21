@@ -1,0 +1,65 @@
+{
+  "rows": 2830743,
+  "features": 78,
+  "empty_rows": 0,
+  "exact_duplicates": 331200,
+  "conflicting_vectors": 719,
+  "conflicting_rows": 7144,
+  "nan_total": 1358,
+  "inf_total": 4376,
+  "neg_rows": 1444427,
+  "constant_cols": [
+    "Bwd PSH Flags",
+    "Bwd URG Flags",
+    "Fwd Avg Bytes/Bulk",
+    "Fwd Avg Packets/Bulk",
+    "Fwd Avg Bulk Rate",
+    "Bwd Avg Bytes/Bulk",
+    "Bwd Avg Packets/Bulk",
+    "Bwd Avg Bulk Rate"
+  ],
+  "identical_groups": [
+    [
+      "Total Fwd Packets",
+      "Subflow Fwd Packets"
+    ],
+    [
+      "Total Backward Packets",
+      "Subflow Bwd Packets"
+    ],
+    [
+      "Fwd Packet Length Mean",
+      "Avg Fwd Segment Size"
+    ],
+    [
+      "Bwd Packet Length Mean",
+      "Avg Bwd Segment Size"
+    ],
+    [
+      "Fwd PSH Flags",
+      "SYN Flag Count"
+    ],
+    [
+      "Fwd URG Flags",
+      "CWE Flag Count"
+    ],
+    [
+      "Fwd Header Length",
+      "Fwd Header Length.1"
+    ]
+  ],
+  "identical_drop": [
+    "Subflow Fwd Packets",
+    "Subflow Bwd Packets",
+    "Avg Fwd Segment Size",
+    "Avg Bwd Segment Size",
+    "SYN Flag Count",
+    "CWE Flag Count",
+    "Fwd Header Length.1"
+  ],
+  "broken_labels": {
+    "Web Attack \u00ef\u00bf\u00bd Brute Force": 1507,
+    "Web Attack \u00ef\u00bf\u00bd XSS": 652,
+    "Web Attack \u00ef\u00bf\u00bd Sql Injection": 21
+  }
+}

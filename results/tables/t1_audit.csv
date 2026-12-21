@@ -1,0 +1,12 @@
+Finding,Measurement,Conclusion
+Size,"2,830,743 rows, 78 features, 15 labels",Large enough for an MLP; full data fits in RAM as float32.
+Empty rows,0,"Drop (no label, all features missing)."
+Class imbalance,19.7 % attack; rarest label: Heartbleed (11),Accuracy is meaningless; use PR-AUC; report rare labels as counts.
+Exact duplicates,"331,200 rows (11.7 %)",Most dangerous: a random split leaks copies into test. Deduplicate before splitting.
+Conflicting duplicates,"719 vectors / 7,144 rows","Same input, different label = label noise; drop all of them."
+NaN / Inf,"1,358 NaN, 4,376 Inf in ['Flow Bytes/s', 'Flow Packets/s']",Convert Inf to NaN; median imputation fitted on train only.
+Impossible negatives,"1,444,427 rows in 13 columns",Clip at 0; keep -1 window size as a flag (means 'not observed').
+Constant columns,"8: ['Bwd PSH Flags', 'Bwd URG Flags', 'Fwd Avg Bytes/Bulk', 'Fwd Avg Packets/Bulk', 'Fwd Avg Bulk Rate', 'Bwd Avg Bytes/Bulk', 'Bwd Avg Packets/Bulk', 'Bwd Avg Bulk Rate']",No information; removed by VarianceThreshold fitted on train.
+Identical columns,"7 redundant: ['Subflow Fwd Packets', 'Subflow Bwd Packets', 'Avg Fwd Segment Size', 'Avg Bwd Segment Size', 'SYN Flag Count', 'CWE Flag Count', 'Fwd Header Length.1']",Drop (incl. Fwd Header Length.1) before deduplication.
+Destination Port,12 labels use one port in >99 % of flows,"Shortcut feature; drop it so the model learns behaviour, not the port."
+Label encoding,"3 labels with broken characters (2,180 rows)",Repair to 'Web Attack - ...'.
